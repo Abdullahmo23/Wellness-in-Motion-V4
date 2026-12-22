@@ -130,8 +130,8 @@ html[dir=rtl] .showcase-detail h3{letter-spacing:0;line-height:1.25}
 .lifestyle{padding-top:35px;padding-bottom:85px}
 .lifestyle-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 .lifestyle-card{position:relative;isolation:isolate;min-height:490px;border-radius:28px;overflow:hidden;display:flex;align-items:end;color:white;background:#222a2d}
-.lifestyle-art{position:absolute;inset:0;z-index:-2;background-image:url('assets/lifestyle.webp');background-size:300% auto;background-repeat:no-repeat;transition:transform .65s cubic-bezier(.2,.75,.25,1)}
-.life-one .lifestyle-art{background-position:0% 50%}.life-two .lifestyle-art{background-position:50% 50%}.life-three .lifestyle-art{background-position:100% 50%}.lifestyle-card:hover .lifestyle-art{transform:scale(1.04)}
+.lifestyle-art{position:absolute;inset:0;z-index:-2;background-size:cover;background-repeat:no-repeat;transition:transform .65s cubic-bezier(.2,.75,.25,1)}
+.life-one .lifestyle-art{background-image:url('assets/routine.webp');background-position:54% center}.life-two .lifestyle-art{background-image:var(--hero-3);background-position:79% center}.life-three .lifestyle-art{background-image:var(--hero-2);background-position:81% center}.lifestyle-card:hover .lifestyle-art{transform:scale(1.04)}
 .lifestyle-card:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,#0e1420ed 0%,#0e1420a9 24%,#0e142013 65%)}
 .lifestyle-copy{padding:27px;width:100%}.lifestyle-copy h3{font-size:31px;font-weight:650;letter-spacing:-.035em;line-height:1.1}.lifestyle-copy p{margin:11px 0 19px;color:#f7f5f1;max-width:280px}.lifestyle-button{display:inline-flex;align-items:center;justify-content:center;min-height:45px;background:#fff;color:var(--ink);border:0;border-radius:100px;font-weight:700;padding:11px 18px;transition:background .2s,color .2s,transform .2s}.lifestyle-button:hover{background:var(--pink);color:white;transform:translateY(-2px)}
 html[dir=rtl] .lifestyle-copy h3{letter-spacing:0}
@@ -151,4 +151,3 @@ html[dir=rtl] .signature-type{font-size:clamp(65px,8vw,110px);letter-spacing:0;l
 .signature-section{min-height:700px;align-items:flex-end}.signature-image{background-position:50% 12%;background-size:auto 67%;inset:-35px -6px 0;background-color:var(--ink)}.signature-shade{background:linear-gradient(0deg,#0e1420 0%,#0e1420f2 37%,#0e14202b 67%,transparent 100%)}.signature-layout{padding:325px 23px 40px;display:block}.signature-type{font-size:clamp(65px,16vw,96px);line-height:.91}.signature-type span:nth-child(2),.signature-type span:nth-child(3){margin-inline-start:0}.signature-message{margin-top:25px;max-width:100%}.signature-message p{font-size:16px;margin-bottom:17px}
 }
 @media(prefers-reduced-motion:reduce){.showcase-stage img,.signature-image{transform:none!important;will-change:auto}.hotspot.active>span{transform:none!important}}
-.life-one .lifestyle-art{background-position:0% 23%}.life-two .lifestyle-art{background-position:50% 23%}.life-three .lifestyle-art{background-position:100% 23%}

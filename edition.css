@@ -20,7 +20,7 @@ html[dir=rtl] h2,html[dir=rtl] h3{line-height:1.45}
 .preview,.detailArt{display:block;width:100%;aspect-ratio:4/5;border-radius:24px;overflow:hidden;position:relative;background:#eee}
 .photo,.altpic{position:absolute;inset:0;background:url(assets/collection.webp) 0 50%/300% auto no-repeat;transition:.5s}
 .pic1{background-position:50% 50%}.pic2{background-position:100% 50%}
-.altpic{opacity:0;background-image:url(assets/lifestyle.webp);background-position:0 23%}.alt1,.alt3{background-position:50% 23%}.alt2,.alt4{background-position:100% 23%}
+.altpic{opacity:0;background:url(assets/showcase.webp) center/cover no-repeat}.alt1,.alt3{background-image:url(assets/signature.webp)}.alt2,.alt4{background-image:var(--hero-3);background-position:79% center}
 @media(hover:hover){.preview:hover .altpic{opacity:1;scale:1.05}}
 .quick{position:absolute;bottom:16px;inset-inline:18px;text-align:center;background:#fffffff2;border-radius:40px;line-height:46px;font-weight:700}
 .itemTitle{font-size:23px;font-weight:700;margin:14px 0 3px}.meta,.note{color:var(--muted)}
